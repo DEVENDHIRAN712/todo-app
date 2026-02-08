@@ -1,38 +1,95 @@
-.App {
-  text-align: center;
+body{
+  background:linear-gradient(135deg,#667eea,#764ba2);
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  font-family:Segoe UI;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.container{
+  background:white;
+  width:460px;
+  padding:25px;
+  border-radius:15px;
+  box-shadow:0 15px 40px rgba(0,0,0,0.3);
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+h1{
+  text-align:center;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+input, select{
+  padding:10px;
+  margin:5px;
+  border-radius:6px;
 }
 
-.App-link {
-  color: #61dafb;
+button{
+  padding:10px;
+  margin:5px;
+  background:#667eea;
+  color:white;
+  border:none;
+  border-radius:6px;
+  cursor:pointer;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.filters button{
+  background:#eee;
+  color:black;
+}
+
+li{
+  background:#f1f1f1;
+  padding:10px;
+  margin:8px 0;
+  border-radius:6px;
+  display:flex;
+  justify-content:space-between;
+}
+
+.stats{
+  display:flex;
+  justify-content:space-between;
+  margin:10px 0;
+}
+
+.stats div{
+  background:#f1f1f1;
+  padding:8px;
+  border-radius:6px;
+  font-size:13px;
+}
+
+/* ---------- DARK MODE ---------- */
+
+.dark{
+  background:#1e1e1e;
+  color:white;
+}
+
+.dark input,
+.dark select{
+  background:#333;
+  color:white;
+  border:1px solid #555;
+}
+
+.dark li{
+  background:#2d2d2d;
+}
+
+.dark button{
+  background:#444;
+  color:white;
+}
+
+.dark .filters button{
+  background:#555;
+  color:white;
+}
+
+.dark .stats div{
+  background:#333;
 }
